@@ -176,5 +176,5 @@ import 'chartjs-adapter-luxon';
 import ZoomPlugin from 'chartjs-plugin-zoom';
 import StreamingPlugin from 'chartjs-plugin-streaming';
 
-Chart.register(ZoomPlugin, ...StreamingPlugin);
+Chart.register(ZoomPlugin, StreamingPlugin);
 ````

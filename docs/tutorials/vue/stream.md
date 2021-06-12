@@ -4,10 +4,10 @@ You can append the data in the callback function and add more chart options. The
 
 #### src/components/MyChart.vue
 
-```html{10-13,16-19,26-36}
+```html{10-14,17-21,28-38}
 <script>
 import { Line } from 'vue-chartjs'
-import 'chartjs-plugin-streaming';
+import 'chartjs-plugin-streaming'
 
 export default {
   extends: Line,
@@ -18,12 +18,14 @@ export default {
         backgroundColor: 'rgba(255, 99, 132, 0.5)',
         borderColor: 'rgb(255, 99, 132)',
         borderDash: [8, 4],
+        fill: true,
         data: []
       }, {
         label: 'Dataset 2',
         backgroundColor: 'rgba(54, 162, 235, 0.5)',
         borderColor: 'rgb(54, 162, 235)',
         cubicInterpolationMode: 'monotone',
+        fill: true,
         data: []
       }]
     }, {
@@ -37,13 +39,13 @@ export default {
                 dataset.data.push({
                   x: Date.now(),
                   y: Math.random()
-                });
-              });
+                })
+              })
             }
           }
         }]
       }
-    });
+    })
   }
 }
 </script>

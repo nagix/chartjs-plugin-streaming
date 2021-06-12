@@ -4,7 +4,7 @@ You can append the data in the callback function and add more chart options. The
 
 #### src/App.js
 
-```jsx{16-19,22-25,33-43}
+```jsx{15-19,22-26,34-44}
 import React, { Component } from 'react';
 import { Line, Chart } from 'react-chartjs-2';
 import 'chartjs-adapter-luxon';
@@ -23,12 +23,14 @@ class App extends Component {
             backgroundColor: 'rgba(255, 99, 132, 0.5)',
             borderColor: 'rgb(255, 99, 132)',
             borderDash: [8, 4],
+            fill: true,
             data: []
           }, {
             label: 'Dataset 2',
             backgroundColor: 'rgba(54, 162, 235, 0.5)',
             borderColor: 'rgb(54, 162, 235)',
             cubicInterpolationMode: 'monotone',
+            fill: true,
             data: []
           }]
         }}
@@ -58,6 +60,6 @@ class App extends Component {
 export default App;
 ```
 
-...and you're done!</h4>
+...and you're done!
 
 See also [GitHub repository](https://github.com/nagix/chartjs-plugin-streaming) and [samples](../../samples/).

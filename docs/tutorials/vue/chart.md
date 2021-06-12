@@ -7,7 +7,7 @@ Now you’ll want to create a chart component named MyChart with a realtime scal
 ```html
 <script>
 import { Line } from 'vue-chartjs'
-import 'chartjs-plugin-streaming';
+import 'chartjs-plugin-streaming'
 
 export default {
   extends: Line,
@@ -24,7 +24,7 @@ export default {
           type: 'realtime'
         }]
       }
-    });
+    })
   }
 }
 </script>

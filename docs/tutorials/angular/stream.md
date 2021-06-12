@@ -4,9 +4,9 @@ You can append the data in the callback function and add more chart options. The
 
 #### src/app/app.component.ts
 
-```ts{13-17,20-24,31-41}
+```ts{15-19,22-26,33-43}
 import { Component } from '@angular/core';
-import { Chart } from 'chart.js';
+import { Chart, ChartDataset, ChartOptions } from 'chart.js';
 import 'chartjs-adapter-luxon';
 import StreamingPlugin from 'chartjs-plugin-streaming';
 
@@ -18,7 +18,7 @@ Chart.register(StreamingPlugin);
   styleUrls: ['./app.component.css']
 })
 export class AppComponent {
-  public datasets: any[] = [{
+  public datasets: ChartDataset[] = [{
     label: 'Dataset 1',
     backgroundColor: 'rgba(255, 99, 132, 0.5)',
     borderColor: 'rgb(255, 99, 132)',
@@ -33,14 +33,14 @@ export class AppComponent {
     fill: true,
     data: []
   }];
-  public options: any = {
+  public options: ChartOptions = {
     scales: {
       x: {
         type: 'realtime',
         realtime: {
           delay: 2000,
-          onRefresh: (chart: any) => {
-            chart.data.datasets.forEach((dataset: any) => {
+          onRefresh: (chart: Chart) => {
+            chart.data.datasets.forEach((dataset: ChartDataset) => {
               dataset.data.push({
                 x: Date.now(),
                 y: Math.random()

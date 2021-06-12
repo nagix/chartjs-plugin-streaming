@@ -6,7 +6,7 @@ And, here’s what it can look like in our component class. Import chartjs-plugi
 
 ```ts
 import { Component } from '@angular/core';
-import { Chart } from 'chart.js';
+import { Chart, ChartDataset, ChartOptions } from 'chart.js';
 import 'chartjs-adapter-luxon';
 import StreamingPlugin from 'chartjs-plugin-streaming';
 
@@ -18,12 +18,12 @@ Chart.register(StreamingPlugin);
   styleUrls: ['./app.component.css']
 })
 export class AppComponent {
-  public datasets: any[] = [{
+  public datasets: ChartDataset[] = [{
     data: []
   }, {
     data: []
   }];
-  public options: any = {
+  public options: ChartOptions = {
     scales: {
       x: {
         type: 'realtime'

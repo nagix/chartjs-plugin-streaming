@@ -158,5 +158,5 @@ import 'chartjs-adapter-luxon';
 import DataLabelsPlugin from 'chartjs-plugin-datalabels';
 import StreamingPlugin from 'chartjs-plugin-streaming';
 
-Chart.register(DataLabelsPlugin, ...StreamingPlugin);
+Chart.register(DataLabelsPlugin, StreamingPlugin);
 ````
