@@ -113,14 +113,14 @@ export default {
     try {
       const plugin = registry.getPlugin('annotation');
       annotationAttachChart(plugin, chart);
-    } catch (e) {
+    } catch {
       annotationDetachChart(chart);
     }
 
     try {
       const plugin = registry.getPlugin('zoom');
       zoomAttachChart(plugin, chart);
-    } catch (e) {
+    } catch {
       zoomDetachChart(chart);
     }
   },
